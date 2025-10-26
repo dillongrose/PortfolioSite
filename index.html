@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dillon Grose | Full-Stack Developer</title>
+
+    <meta name="description" content="Portfolio of Dillon Grose — Georgia Tech Computer Science student and full-stack developer focusing on AI, LLM work, and real-time apps." />
+    <meta name="keywords" content="Dillon Grose, Georgia Tech, full stack developer, AI, LLM, React, Node.js, Python" />
+
+    <meta property="og:title" content="Dillon Grose | Full-Stack Developer & Georgia Tech CS" />
+    <meta property="og:description" content="Explore projects like Parlay Party, Ramblin Recs, and TasksAPI. Full-stack, AI, high speed systems." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="preview.png" />
+    <meta property="og:url" content="https://dillongrose.dev" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dillon Grose | Full-Stack Developer" />
+    <meta name="twitter:description" content="Georgia Tech CS. Full-stack and AI driven product work." />
+    <meta name="twitter:image" content="preview.png" />
+
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="nav">
+        <div class="nav-inner">
+            <div class="logo">DG</div>
+            <nav class="links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="name">Dillon Grose</h1>
+            <h2 class="tagline">Full-Stack Developer · Georgia Tech CS</h2>
+
+            <p class="blurb">
+                I build fast, practical software. I focus on full-stack development, AI/LLM work, and real-time product experiences.
+            </p>
+
+            <div class="cta-row">
+                <a class="btn primary" href="#projects">View my work</a>
+                <a class="btn ghost" href="#contact">Get in touch</a>
+                <a class="btn outline" href="Dillon_Grose_resume.pdf" download>Download Resume</a>
+            </div>
+
+            <div class="social-row">
+                <a href="https://github.com/dillongrose" target="_blank" rel="noopener">GitHub</a>
+                <span>·</span>
+                <a href="https://linkedin.com/in/dillongrose" target="_blank" rel="noopener">LinkedIn</a>
+                <span>·</span>
+                <a href="mailto:dillonleegrose@gmail.com">Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="section-inner">
+            <div class="section-head">
+                <h3 class="section-title accent-text">About</h3>
+                <div class="line"></div>
+            </div>
+
+            <!-- responsive 2-column layout -->
+            <div class="about-wrapper">
+                <!-- left side: text -->
+                <div class="about-left">
+                    <p>
+                        I’m a Computer Science major at the Georgia Institute of Technology. I like building full-stack
+                        tools, AI powered systems, and real-time user experiences that people actually use instead of just
+                        pitching as ideas.
+                    </p>
+
+                    <p>
+                        Right now I’m doing undergraduate research with Shape Machine at Georgia Tech. I’m building an
+                        AutoCAD plugin in C# and .NET that talks to a Python geometry engine. The plugin lets designers run
+                        rule based modeling and computational geometry directly inside CAD instead of bouncing between tools.
+                        I built the cross language bridge so C#/.NET and Python can talk cleanly and fast.
+                    </p>
+
+                    <p>
+                        I’m also developing a proprietary LLM workflow for Who’s Got Next Music (WGNM). The system pulls artist
+                        performance data from streaming and social platforms, cleans it, and then generates plain-English
+                        strategy reports that tell emerging artists what’s working and where to focus next. My work there is
+                        about making AI actually useful, not just interesting.
+                    </p>
+                </div>
+
+                <!-- right side: headshot and fast facts -->
+                <div class="about-right">
+                    <div class="headshot-card">
+                        <img src="headshot.jpeg" alt="Dillon Grose headshot" class="headshot-img" />
+                    </div>
+
+                    <div class="fast-facts-grid">
+                        <div class="info-card">
+                            <div class="label">School</div>
+                            <div class="value">Georgia Tech · BS Computer Science<br />Expected Graduation May 2027</div>
+                        </div>
+                        <div class="info-card">
+                            <div class="label">Focus Areas</div>
+                            <div class="value">Full-Stack Dev, AI/LLM, Object Oriented Programming</div>
+                        </div>
+                        <div class="info-card">
+                            <div class="label">Languages</div>
+                            <div class="value">Python, Java, C++, C#, JavaScript, SQL</div>
+                        </div>
+                        <div class="info-card">
+                            <div class="label">Frameworks</div>
+                            <div class="value">React, Node.js, Flask, React Native, .NET, Django</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end about-wrapper -->
+        </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section alt">
+        <div class="section-inner">
+            <div class="section-head">
+                <h3 class="section-title accent-text">Featured Projects</h3>
+                <div class="line"></div>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project card 1 -->
+                <div class="project-card">
+                    <div class="project-head">
+                        <div>
+                            <h4 class="project-title">LLM Development for Who’s Got Next Music (WGNM)</h4>
+                            <div class="project-tags">
+                                <span class="tag">LLM</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Data Pipelines</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        Working with WGNM to develop a proprietary Large Language Model that gives rising artists
+                        personalized reports. The system pulls streaming and social data, cleans it, and then generates
+                        actionable insights to help artists grow audience reach. I build fine tuned model pipelines
+                        that turn raw music data into clear strategy for the artist.
+                    </p>
+                    <div class="project-links">
+                        <span class="private-note">Private project (not public on GitHub)</span>
+                    </div>
+                </div>
+
+                <!-- Project card 2 -->
+                <div class="project-card">
+                    <div class="project-head">
+                        <div>
+                            <h4 class="project-title">Parlay Party · HackGT 2025</h4>
+                            <div class="project-tags">
+                                <span class="tag">React Native</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Supabase</span>
+                                <span class="tag">OpenAI API</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        A real time social sports betting experience built during HackGT. Group chat,
+                        live leaderboards, and interactive polls around active parlays. I built an
+                        Attention Engine in Node.js with Socket.IO and the OpenAI API that simulates
+                        play by play updates and flags clutch moments. The app pushed new play data
+                        about every 800 ms with roughly 200 ms client latency in a React Native + Expo
+                        front end.
+                    </p>
+                    <div class="project-links">
+                        <a class="proj-link" href="https://devpost.com/software/parlayparty" target="_blank" rel="noopener">
+                            View project
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project card 3 -->
+                <div class="project-card">
+                    <div class="project-head">
+                        <div>
+                            <h4 class="project-title">Ramblin Recs · GT Event Recommender</h4>
+                            <div class="project-tags">
+                                <span class="tag">React / TypeScript</span>
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">AWS</span>
+                                <span class="tag">FastAPI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        Full stack campus event recommender for Georgia Tech. I scrape 450+ event posts
+                        from campus calendars, normalize them into PostgreSQL, rank them by recency and
+                        interest tags, and return a personalized feed that explains why each event was
+                        suggested. Features a responsive GT themed UI, filters, and deep links.
+                    </p>
+                    <div class="project-links">
+                        <a class="proj-link" href="https://github.com/dillongrose/Ramblin-Recs" target="_blank" rel="noopener">
+                            GitHub Repo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project card 4 -->
+                <div class="project-card">
+                    <div class="project-head">
+                        <div>
+                            <h4 class="project-title">TasksAPI</h4>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">REST</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        A Flask based REST API for task management using service oriented structure. Exposes clean
+                        CRUD endpoints with JSON responses and strong error handling. Benchmarked at 450+ requests
+                        per second with average latency under 160 ms. Documented in Postman for easy client integration.
+                    </p>
+                    <div class="project-links">
+                        <a class="proj-link" href="https://github.com/dillongrose/TasksAPI" target="_blank" rel="noopener">
+                            GitHub Repo
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+        <div class="section-inner">
+            <div class="section-head">
+                <h3 class="section-title accent-text">Experience</h3>
+                <div class="line"></div>
+            </div>
+
+            <div class="exp-list">
+
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role">Undergraduate Researcher · Shape Machine</div>
+                            <div class="exp-place">Georgia Tech · Aug 2025 – Present · Atlanta, GA</div>
+                        </div>
+                    </div>
+                    <p class="exp-desc">
+                        Building an AutoCAD plugin in C# and .NET that integrates Shape Machine’s Python engine for
+                        rule based modeling and computational geometry. I implemented the C#/.NET to Python bridge so
+                        designers can run geometric transformations directly inside AutoCAD without leaving their workflow.
+                    </p>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role">Logistics Intern · Injured Gadgets</div>
+                            <div class="exp-place">May 2023 – Aug 2023 · Norcross, GA</div>
+                        </div>
+                    </div>
+                    <p class="exp-desc">
+                        Built and maintained Excel based tracking tools for 300+ SKUs, automated low stock alerts that cut
+                        out of stock issues by 36 percent, and improved warehouse organization for faster pulls and packing.
+                        Helped process and prep 20+ customer orders daily.
+                    </p>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role">Technical Director · Cannon UMC</div>
+                            <div class="exp-place">May 2020 – May 2023 · Snellville, GA</div>
+                        </div>
+                    </div>
+                    <p class="exp-desc">
+                        Led and trained a four person AV team delivering live broadcast to 600+ weekly attendees. Standardized
+                        workflows and handled live issues in real time to keep streams stable and professional.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+        <div class="section-inner contact-inner">
+            <div class="section-head">
+                <h3 class="section-title accent-text">Contact</h3>
+                <div class="line"></div>
+            </div>
+
+            <div class="contact-card">
+
+                <div class="contact-logos-row">
+                    <!-- Email icon inline SVG -->
+                    <a class="contact-logo-link" href="mailto:dillonleegrose@gmail.com" title="Email">
+                        <svg class="contact-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 
+                                     0-2-.9-2-2V6c0-1.1.9-2 2-2zm0 
+                                     2v.01L12 13l8-6.99V6H4zm16 
+                                     12v-9l-8 7-8-7v9h16z"
+                                  fill="currentColor"/>
+                        </svg>
+                    </a>
+
+                    <!-- LinkedIn icon inline SVG -->
+                    <a class="contact-logo-link" href="https://linkedin.com/in/dillongrose" target="_blank" rel="noopener" title="LinkedIn">
+                        <svg class="contact-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 
+                                     4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 
+                                     2.5zM.5 8h4V24h-4V8zm7.5 
+                                     0h3.8v2.2h.05c.53-1 1.82-2.2 3.75-2.2 
+                                     4.01 0 4.75 2.64 4.75 6.08V24h-4v-7.9c0-1.89-.03-4.33-2.64-4.33-2.64 
+                                     0-3.04 2.06-3.04 4.2V24h-4V8z"
+                                  fill="currentColor"/>
+                        </svg>
+                    </a>
+
+                    <!-- GitHub icon inline SVG -->
+                    <a class="contact-logo-link" href="https://github.com/dillongrose" target="_blank" rel="noopener" title="GitHub">
+                        <svg class="contact-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 
+                                     9.39 7.86 10.91.58.1.79-.25.79-.56 
+                                     0-.28-.01-1.03-.02-2.02-3.2.69-3.88-1.54-3.88-1.54-.53-1.36-1.3-1.72-1.3-1.72-1.06-.73.08-.72.08-.72 
+                                     1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.72 
+                                     0-1.26.45-2.29 1.2-3.09-.12-.29-.52-1.46.11-3.04 
+                                     0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.99 0 2 .13 2.94.39 
+                                     2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.24 2.75.12 3.04.75.8 1.2 1.83 1.2 3.09 
+                                     0 4.45-2.69 5.43-5.25 5.72.42.36.79 1.08.79 2.18 
+                                     0 1.57-.02 2.84-.02 3.22 0 .31.21.67.8.56A10.99 10.99 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+                                  fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="email-copy-block">
+                    <span class="email-label">Email:</span>
+                    <span class="email-value" id="emailText">dillonleegrose@gmail.com</span>
+                    <button class="copy-btn" onclick="copyEmail()">Copy</button>
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <p>© <span id="year"></span> Dillon Grose</p>
+            </div>
+        </div>
+    </section>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function copyEmail() {
+        const email = document.getElementById("emailText").textContent;
+        navigator.clipboard.writeText(email);
+        alert("Email copied: " + email);
+    }
+</script>
+</body>
+</html>
